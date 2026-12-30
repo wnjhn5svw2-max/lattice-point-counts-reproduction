@@ -1,0 +1,46 @@
+{
+  "controls": {
+    "no_k_le_j": {
+      "j": 0,
+      "k": 1,
+      "left": 0,
+      "width": "2/3",
+      "wrong_right": "1/3"
+    },
+    "redrawn_V": {
+      "h": "1/3",
+      "independent_two_hits": "1/9",
+      "shared_two_hits": "1/3",
+      "width": 2
+    },
+    "wrong_sign": {
+      "U": "1/2",
+      "V": "1/6",
+      "correct_sum": 1,
+      "flat_profile": 0,
+      "h": "1/3",
+      "width": 1,
+      "wrong_sum": 2
+    }
+  },
+  "counts": {
+    "boundary_losses": 5319,
+    "conditional_coefficients": 2910,
+    "fractional_boundary": 5,
+    "joint_coefficients": 5525,
+    "joint_profiles": 200,
+    "negative_row_cells": 3438,
+    "null_groups": 725,
+    "off_boundary": 58410,
+    "pointwise_probes": 9020,
+    "positive_cells": 11467,
+    "rotation_values": 600,
+    "shifted_arc": 92053,
+    "simultaneous_boundary": 654,
+    "slices": 1080,
+    "varying_exception": 136,
+    "wrong_sign_failures": 15045
+  },
+  "scope": "finite exact arithmetic, not an a.e. proof",
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these reproduction materials, please cite them and the accompanying article."
+title: "Reproduction materials for Sharp moment thresholds and height extension for lattice-point counts in polygonal bands and convex polygons"
+type: software
+authors:
+  - family-names: "Matsunami"
+    given-names: "H."
+version: "1.0.0"

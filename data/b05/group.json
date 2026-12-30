@@ -1,0 +1,47 @@
+{
+  "controls": {
+    "flat_endpoint_failures": 2,
+    "rotations_minus_plus": [
+      1,
+      2
+    ],
+    "width_two_changing_profile_middle_mass": [
+      "0",
+      "2/3"
+    ],
+    "width_two_thirds_P00_P10_P11": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ]
+  },
+  "counts": {
+    "atomic_cases": 16384,
+    "atomic_supported": 9568,
+    "fractional_right_boundary": 7,
+    "integer_comparisons": 60,
+    "integer_zero_exceptions": 3,
+    "integrated_laws": 570,
+    "mixture_comparisons": 360,
+    "null_violations_ignored": 1150,
+    "part_evaluations": 4410,
+    "positive_cells": 13325,
+    "reflections": 630,
+    "rotation_cells": 4043,
+    "shifted_evaluations": 3600,
+    "truncations_detected": 6816
+  },
+  "status": "PASS",
+  "widths": [
+    "1/8",
+    "2/3",
+    "1",
+    "8/7",
+    "7/4",
+    "2",
+    "17/8",
+    "8/3",
+    "3",
+    "13/4"
+  ]
+}

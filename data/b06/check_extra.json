@@ -1,0 +1,159 @@
+{
+  "cases": 9,
+  "counts": {
+    "endpoint_counts": 3058,
+    "half_law_equalities": 9,
+    "integer_law_equalities": 9,
+    "law_pairs": 54,
+    "moment_equalities": 102,
+    "positive_area_sectors": 4441,
+    "quarter_coefficients": 44,
+    "tails": 60
+  },
+  "heights": [
+    "1/4",
+    "1/2",
+    "5/7",
+    "1",
+    "9/4",
+    "17/6"
+  ],
+  "mutants_rejected": 7,
+  "negative_controls": {
+    "conditional_mass_used_as_unconditional_tv": {
+      "baseline": "1/24",
+      "mutant": "1/16"
+    },
+    "drop_extra_mean": {
+      "baseline": "11/12",
+      "mutant": "7/12"
+    },
+    "independent_vertical_phases_tail_all_hit": {
+      "baseline": "1/4",
+      "mutant": "1/64"
+    },
+    "last_unshifted_empty_difference": {
+      "baseline": "-1/48",
+      "mutant": "1/24"
+    },
+    "lower_closed_count": {
+      "baseline": "0",
+      "mutant": "3"
+    },
+    "reverse_subtraction_empty_difference": {
+      "baseline": "-1/48",
+      "mutant": "1/48"
+    },
+    "right_closed_count": {
+      "baseline": "3",
+      "mutant": "4"
+    }
+  },
+  "quarter": [
+    {
+      "a": "1099511627777/1099511627776",
+      "b": "1/1099511627776",
+      "empty_difference": "-1/35184372088832",
+      "extras": 0,
+      "p": 2,
+      "tv": "1/17592186044416"
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "empty_difference": "-1/32",
+      "extras": 0,
+      "p": 2,
+      "tv": "1/16"
+    },
+    {
+      "a": "3",
+      "b": "1",
+      "empty_difference": "-1/64",
+      "extras": 0,
+      "p": 3,
+      "tv": "1/16"
+    },
+    {
+      "a": "3298534883329/1099511627776",
+      "b": "1/1099511627776",
+      "empty_difference": "-1/35184372088832",
+      "extras": 2,
+      "p": 2,
+      "tv": "1/17592186044416"
+    },
+    {
+      "a": "3298534883329/1099511627776",
+      "b": "1/1099511627776",
+      "empty_difference": "-1/140737488355328",
+      "extras": 0,
+      "p": 4,
+      "tv": "1/17592186044416"
+    },
+    {
+      "a": "11/3",
+      "b": "2/3",
+      "empty_difference": "-1/96",
+      "extras": 1,
+      "p": 3,
+      "tv": "1/24"
+    },
+    {
+      "a": "5",
+      "b": "1",
+      "empty_difference": "-1/32",
+      "extras": 3,
+      "p": 2,
+      "tv": "1/16"
+    },
+    {
+      "a": "5",
+      "b": "1",
+      "empty_difference": "-1/256",
+      "extras": 0,
+      "p": 5,
+      "tv": "1/16"
+    },
+    {
+      "a": "6597069766655/1099511627776",
+      "b": "1099511627775/1099511627776",
+      "empty_difference": "-1099511627775/70368744177664",
+      "extras": 3,
+      "p": 3,
+      "tv": "1099511627775/17592186044416"
+    }
+  ],
+  "scope": "finite rational diagnostics only",
+  "status": "PASS",
+  "width_three_r2": {
+    "1/2": {
+      "even": [
+        "11/32",
+        "5/32",
+        "5/32",
+        "11/32"
+      ],
+      "odd": [
+        "11/32",
+        "5/32",
+        "5/32",
+        "11/32"
+      ]
+    },
+    "1/4": {
+      "even": [
+        "19/32",
+        "3/16",
+        "3/32",
+        "1/8"
+      ],
+      "odd": [
+        "39/64",
+        "9/64",
+        "9/64",
+        "7/64"
+      ]
+    }
+  },
+  "widths": 7
+}

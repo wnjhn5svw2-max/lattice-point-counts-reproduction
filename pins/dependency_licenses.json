@@ -1,0 +1,74 @@
+[
+  {
+    "git_blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "license": "Apache-2.0",
+    "pkg": "mathlib",
+    "ref": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "repo": "leanprover-community/mathlib4",
+    "url": "https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "plausible",
+    "ref": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "repo": "leanprover-community/plausible",
+    "url": "https://github.com/leanprover-community/plausible/blob/77e08eddc486491d7b9e470926b3dbe50319451a/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "LeanSearchClient",
+    "ref": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "repo": "leanprover-community/LeanSearchClient",
+    "url": "https://github.com/leanprover-community/LeanSearchClient/blob/25078369972d295301f5a1e53c3e5850cf6d9d4c/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "importGraph",
+    "ref": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "repo": "leanprover-community/import-graph",
+    "url": "https://github.com/leanprover-community/import-graph/blob/e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "proofwidgets",
+    "ref": "c4919189477c3221e6a204008998b0d724f49904",
+    "repo": "leanprover-community/ProofWidgets4",
+    "url": "https://github.com/leanprover-community/ProofWidgets4/blob/c4919189477c3221e6a204008998b0d724f49904/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "aesop",
+    "ref": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "repo": "leanprover-community/aesop",
+    "url": "https://github.com/leanprover-community/aesop/blob/5d50b08dedd7d69b3d9b3176e0d58a23af228884/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "Qq",
+    "ref": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "repo": "leanprover-community/quote4",
+    "url": "https://github.com/leanprover-community/quote4/blob/fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02/LICENSE"
+  },
+  {
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "license": "Apache-2.0",
+    "pkg": "batteries",
+    "ref": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "repo": "leanprover-community/batteries",
+    "url": "https://github.com/leanprover-community/batteries/blob/f5d04a9c4973d401c8c92500711518f7c656f034/LICENSE"
+  },
+  {
+    "git_blob_sha": "98b19b60b19889fb74443ff5fe2cf36babf017f9",
+    "license": "MIT",
+    "pkg": "Cli",
+    "ref": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "repo": "leanprover/lean4-cli",
+    "url": "https://github.com/leanprover/lean4-cli/blob/02dbd02bc00ec4916e99b04b2245b30200e200d0/LICENSE"
+  }
+]

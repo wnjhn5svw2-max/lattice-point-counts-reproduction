@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "conditional_bit_patterns": 17388,
+    "conditional_cells": 1134,
+    "direct_cells_vs_box": 1224,
+    "direct_positive_cells": 16962,
+    "horizontal_edges": 160,
+    "laws": 306,
+    "low_moments_including_zero": 414,
+    "nonzero_top_moment": 34,
+    "pointwise_shifted_power_sums": 5244,
+    "quarter_and_shift_atoms": 260,
+    "width_p_pairs": 17
+  },
+  "heights": [
+    "-1/8",
+    "0",
+    "1/4",
+    "1/2",
+    "7/8",
+    "1",
+    "5/4",
+    "2",
+    "25/8"
+  ],
+  "negative_controls": {
+    "conditional_overlap": "1/16",
+    "half_endpoint_even_odd_pgf_sums_at_2": [
+      4,
+      5
+    ],
+    "iid_vertical_full_group_empty_both": "9/16",
+    "tail_actual_vs_if_shift_by_ceil": [
+      2,
+      3
+    ],
+    "u_zero_actual_vs_if_full": [
+      1,
+      2
+    ],
+    "unnormalized_overlap": "1/64"
+  },
+  "status": "PASS",
+  "width_three": {
+    "1/2": [
+      [
+        "11/32",
+        "5/32",
+        "5/32",
+        "11/32"
+      ],
+      [
+        "11/32",
+        "5/32",
+        "5/32",
+        "11/32"
+      ]
+    ],
+    "1/4": [
+      [
+        "19/32",
+        "3/16",
+        "3/32",
+        "1/8"
+      ],
+      [
+        "39/64",
+        "9/64",
+        "9/64",
+        "7/64"
+      ]
+    ]
+  },
+  "widths": [
+    "114/113",
+    "225/113",
+    "2",
+    "227/113",
+    "3",
+    "340/113",
+    "451/113",
+    "4",
+    "453/113",
+    "11/2"
+  ]
+}

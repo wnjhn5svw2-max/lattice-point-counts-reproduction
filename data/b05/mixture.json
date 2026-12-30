@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "above_small_support": 308,
+    "coefficient_comparisons": 11648,
+    "failure_without_lower_exclusion": 174,
+    "group_evaluations": 4480,
+    "integer_height_laws": 112,
+    "laws": 448,
+    "lower_integer": 1856,
+    "phase_cells": 4094,
+    "row_tuples": 11136,
+    "under_columnRows_add": 9280,
+    "upper_integer": 1392,
+    "with_negative_rows": 5208,
+    "zero_column_group_laws": 64,
+    "zero_mass_last_group_laws": 192
+  },
+  "example": {
+    "a": "3/2",
+    "height": "5/2",
+    "law": {
+      "2": "1/4",
+      "3": "1/4",
+      "4": "1/4",
+      "6": "1/4"
+    },
+    "profile": "constant -2",
+    "wrong_common_shift_mass_at_6": "0",
+    "wrong_independence_mass_at_5": "1/8",
+    "wrong_truncation_retained_mass": "1/4"
+  },
+  "status": "PASS"
+}

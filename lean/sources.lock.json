@@ -1,0 +1,65 @@
+{
+  "mathlib": {
+    "commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "archive_sha256": "fd6bd32a498dcf50a28df78270838ae7b995f25cbd03beec4b3b79f31c3df550",
+    "source_count": 6699,
+    "source_tree_sha256": "7b4d342d4001f71488ca4d38b3dd31b88e46bfc2f636b7148c25186b28430990",
+    "url": "https://github.com/leanprover-community/mathlib4.git"
+  },
+  "plausible": {
+    "commit": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "archive_sha256": "91d72e812d5364e8f9ca10b4cda705346f44f14e82fda023b25e68881895b772",
+    "source_count": 14,
+    "source_tree_sha256": "d828fdc8408598b4db7543849799e0748fabc8be5e7a6572e41b3d39510ec862",
+    "url": "https://github.com/leanprover-community/plausible"
+  },
+  "LeanSearchClient": {
+    "commit": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "archive_sha256": "450e9a9494fadaab844f71de7663cedf7a18c02a441648efc15eed4ffe9cb949",
+    "source_count": 12,
+    "source_tree_sha256": "055f637c1bce863328f15597b2b9051278b8a77351b799ef615ca4197eae7ea8",
+    "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  "importGraph": {
+    "commit": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "archive_sha256": "4a57246f0cead0de9383260f54341c4175062cbc12039d3d19d4b7470dc5dea4",
+    "source_count": 17,
+    "source_tree_sha256": "0c0b035035316c75e68388b1d475b0b9ef4be609c6cb5ded431949cc8a33374e",
+    "url": "https://github.com/leanprover-community/import-graph"
+  },
+  "proofwidgets": {
+    "commit": "c4919189477c3221e6a204008998b0d724f49904",
+    "archive_sha256": "1a871906b225b6f02962e4e0f77536eb56d71c9988cf0a1c727fa7b93d3dfc63",
+    "source_count": 40,
+    "source_tree_sha256": "3d2e81c9f822b49cbf19bdc9366fa70dd5c01afff5cb3818cbcc3738a1c3624d",
+    "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  "aesop": {
+    "commit": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "archive_sha256": "01701770d7dbc11792ef329c67492bf5d472a46c72219911c959049e6331d34f",
+    "source_count": 244,
+    "source_tree_sha256": "7234eceda4152de4c22f71b82761923440b6eeb3e1a7d4b90daf43721510e668",
+    "url": "https://github.com/leanprover-community/aesop"
+  },
+  "Qq": {
+    "commit": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "archive_sha256": "bd7ac49fdc62dfc23af3cb2c8be5dd14fceff3553375dcfcb3a6e3b0e7b3b75b",
+    "source_count": 29,
+    "source_tree_sha256": "2ad5eb912cade5e4dae29bfe7f8ee7ab9e5de01d0f4892bd18ebbca8f63965eb",
+    "url": "https://github.com/leanprover-community/quote4"
+  },
+  "batteries": {
+    "commit": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "archive_sha256": "cc864d6e653231cbe8874cbff5459845e293b2d17741b7ee473b970808242732",
+    "source_count": 229,
+    "source_tree_sha256": "3f497f92779c4b7f2576a25c117fdcb085310daaebcf9745b84db3559c5ba7d7",
+    "url": "https://github.com/leanprover-community/batteries"
+  },
+  "Cli": {
+    "commit": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "archive_sha256": "effde04639cf71aee8172ba06b12d6b953b1e6ce90660c28f7f09ad98c4b717c",
+    "source_count": 8,
+    "source_tree_sha256": "30f0fb1e870c8e0f5311bf95e6ebbb826a4bc0b9eea3c35bd9f988ccef4949f0",
+    "url": "https://github.com/leanprover/lean4-cli"
+  }
+}
